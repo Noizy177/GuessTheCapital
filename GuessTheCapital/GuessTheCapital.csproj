@@ -1,0 +1,764 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Resources\Contours\algeria_contour.png" />
+    <None Remove="Resources\Contours\angola_contour.png" />
+    <None Remove="Resources\Contours\argentina_contour.png" />
+    <None Remove="Resources\Contours\austria_contour.png" />
+    <None Remove="Resources\Contours\belarus_contour.png" />
+    <None Remove="Resources\Contours\bolivia_contour.png" />
+    <None Remove="Resources\Contours\brazil_contour.png" />
+    <None Remove="Resources\Contours\cameroon_contour.png" />
+    <None Remove="Resources\Contours\canada_contour.png" />
+    <None Remove="Resources\Contours\chile_contour.png" />
+    <None Remove="Resources\Contours\china_contour.png" />
+    <None Remove="Resources\Contours\colombia_contour.png" />
+    <None Remove="Resources\Contours\cuba_contour.png" />
+    <None Remove="Resources\Contours\czechia_contour.png" />
+    <None Remove="Resources\Contours\ecuador_contour.png" />
+    <None Remove="Resources\Contours\egypt_contour.png" />
+    <None Remove="Resources\Contours\ethiopia_contour.png" />
+    <None Remove="Resources\Contours\france_contour.png" />
+    <None Remove="Resources\Contours\georgia_contour.png" />
+    <None Remove="Resources\Contours\germany_contour.png" />
+    <None Remove="Resources\Contours\greece_contour.png" />
+    <None Remove="Resources\Contours\india_contour.png" />
+    <None Remove="Resources\Contours\indonesia_contour.png" />
+    <None Remove="Resources\Contours\iran_contour.png" />
+    <None Remove="Resources\Contours\israel_contour.png" />
+    <None Remove="Resources\Contours\italy_contour.png" />
+    <None Remove="Resources\Contours\jamaica_contour.png" />
+    <None Remove="Resources\Contours\japan_contour.png" />
+    <None Remove="Resources\Contours\kazakhstan_contour.png" />
+    <None Remove="Resources\Contours\kenya_contour.png" />
+    <None Remove="Resources\Contours\libya_contour.png" />
+    <None Remove="Resources\Contours\madagascar_contour.png" />
+    <None Remove="Resources\Contours\mexico_contour.png" />
+    <None Remove="Resources\Contours\morocco_contour.png" />
+    <None Remove="Resources\Contours\netherlands_contour.png" />
+    <None Remove="Resources\Contours\nigeria_contour.png" />
+    <None Remove="Resources\Contours\north_korea_contour.png" />
+    <None Remove="Resources\Contours\panama_contour.png" />
+    <None Remove="Resources\Contours\peru_contour.png" />
+    <None Remove="Resources\Contours\poland_contour.png" />
+    <None Remove="Resources\Contours\portugal_contour.png" />
+    <None Remove="Resources\Contours\russia_contour.png" />
+    <None Remove="Resources\Contours\saudi_arabia_contour.png" />
+    <None Remove="Resources\Contours\senegal_contour.png" />
+    <None Remove="Resources\Contours\south_africa_contour.png" />
+    <None Remove="Resources\Contours\south_korea_contour.png" />
+    <None Remove="Resources\Contours\spain_contour.png" />
+    <None Remove="Resources\Contours\sweden_contour.png" />
+    <None Remove="Resources\Contours\switzerland_contour.png" />
+    <None Remove="Resources\Contours\tanzania_contour.png" />
+    <None Remove="Resources\Contours\thailand_contour.png" />
+    <None Remove="Resources\Contours\tunisia_contour.png" />
+    <None Remove="Resources\Contours\turkey_contour.png" />
+    <None Remove="Resources\Contours\uae_contour.png" />
+    <None Remove="Resources\Contours\uk_contour.png" />
+    <None Remove="Resources\Contours\uruguay_contour.png" />
+    <None Remove="Resources\Contours\usa_contour.png" />
+    <None Remove="Resources\Contours\venezuela_contour.png" />
+    <None Remove="Resources\Contours\vietnam_contour.png" />
+    <None Remove="Resources\Contours\zimbabwe_contour.png" />
+    <None Remove="Resources\Data\Countries.json" />
+    <None Remove="Resources\Data\Records.json" />
+    <None Remove="Resources\Flags\algeria_flag.png" />
+    <None Remove="Resources\Flags\angola_flag.png" />
+    <None Remove="Resources\Flags\argentina_flag.png" />
+    <None Remove="Resources\Flags\austria_flag.png" />
+    <None Remove="Resources\Flags\belarus_flag.png" />
+    <None Remove="Resources\Flags\bolivia_flag.png" />
+    <None Remove="Resources\Flags\brazil_flag.png" />
+    <None Remove="Resources\Flags\cameroon_flag.png" />
+    <None Remove="Resources\Flags\canada_flag.png" />
+    <None Remove="Resources\Flags\chile_flag.png" />
+    <None Remove="Resources\Flags\china_flag.png" />
+    <None Remove="Resources\Flags\colombia_flag.png" />
+    <None Remove="Resources\Flags\cuba_flag.png" />
+    <None Remove="Resources\Flags\czechia_flag.png" />
+    <None Remove="Resources\Flags\ecuador_flag.png" />
+    <None Remove="Resources\Flags\egypt_flag.png" />
+    <None Remove="Resources\Flags\ethiopia_flag.png" />
+    <None Remove="Resources\Flags\france_flag.png" />
+    <None Remove="Resources\Flags\georgia_flag.png" />
+    <None Remove="Resources\Flags\germany_flag.png" />
+    <None Remove="Resources\Flags\greece_flag.png" />
+    <None Remove="Resources\Flags\india_flag.png" />
+    <None Remove="Resources\Flags\indonesia_flag.png" />
+    <None Remove="Resources\Flags\iran_flag.png" />
+    <None Remove="Resources\Flags\israel_flag.png" />
+    <None Remove="Resources\Flags\italy_flag.png" />
+    <None Remove="Resources\Flags\jamaica_flag.png" />
+    <None Remove="Resources\Flags\japan_flag.png" />
+    <None Remove="Resources\Flags\kazakhstan_flag.png" />
+    <None Remove="Resources\Flags\kenya_flag.png" />
+    <None Remove="Resources\Flags\libya_flag.png" />
+    <None Remove="Resources\Flags\madagascar_flag.png" />
+    <None Remove="Resources\Flags\mexico_flag.png" />
+    <None Remove="Resources\Flags\morocco_flag.png" />
+    <None Remove="Resources\Flags\netherlands_flag.png" />
+    <None Remove="Resources\Flags\nigeria_flag.png" />
+    <None Remove="Resources\Flags\north_korea_flag.png" />
+    <None Remove="Resources\Flags\panama_flag.png" />
+    <None Remove="Resources\Flags\peru_flag.png" />
+    <None Remove="Resources\Flags\poland_flag.png" />
+    <None Remove="Resources\Flags\portugal_flag.png" />
+    <None Remove="Resources\Flags\russia_flag.png" />
+    <None Remove="Resources\Flags\saudi_arabia_flag.png" />
+    <None Remove="Resources\Flags\senegal_flag.png" />
+    <None Remove="Resources\Flags\south_africa_flag.png" />
+    <None Remove="Resources\Flags\south_korea_flag.png" />
+    <None Remove="Resources\Flags\spain_flag.png" />
+    <None Remove="Resources\Flags\sweden_flag.png" />
+    <None Remove="Resources\Flags\switzerland_flag.png" />
+    <None Remove="Resources\Flags\tanzania_flag.png" />
+    <None Remove="Resources\Flags\thailand_flag.png" />
+    <None Remove="Resources\Flags\tunisia_flag.png" />
+    <None Remove="Resources\Flags\turkey_flag.png" />
+    <None Remove="Resources\Flags\uae_flag.png" />
+    <None Remove="Resources\Flags\uk_flag.png" />
+    <None Remove="Resources\Flags\uruguay_flag.png" />
+    <None Remove="Resources\Flags\usa_flag.png" />
+    <None Remove="Resources\Flags\venezuela_flag.png" />
+    <None Remove="Resources\Flags\vietnam_flag.png" />
+    <None Remove="Resources\Flags\zimbabwe_flag.png" />
+    <None Remove="Resources\Landmarks\algeria_landmark.jpg" />
+    <None Remove="Resources\Landmarks\angola_landmark.jpg" />
+    <None Remove="Resources\Landmarks\argentina_landmark.jpg" />
+    <None Remove="Resources\Landmarks\austria_landmark.jpg" />
+    <None Remove="Resources\Landmarks\belarus_landmark.jpg" />
+    <None Remove="Resources\Landmarks\bolivia_landmark.jpg" />
+    <None Remove="Resources\Landmarks\brazil_landmark.jpg" />
+    <None Remove="Resources\Landmarks\cameroon_landmark.jpg" />
+    <None Remove="Resources\Landmarks\canada_landmark.jpg" />
+    <None Remove="Resources\Landmarks\chile_landmark.jpg" />
+    <None Remove="Resources\Landmarks\china_landmark.jpg" />
+    <None Remove="Resources\Landmarks\colombia_landmark.jpg" />
+    <None Remove="Resources\Landmarks\cuba_landmark.jpg" />
+    <None Remove="Resources\Landmarks\czechia_landmark.jpg" />
+    <None Remove="Resources\Landmarks\ecuador_landmark.jpg" />
+    <None Remove="Resources\Landmarks\egypt_landmark.jpg" />
+    <None Remove="Resources\Landmarks\ethiopia_landmark.jpg" />
+    <None Remove="Resources\Landmarks\france_landmark.jpg" />
+    <None Remove="Resources\Landmarks\georgia_landmark.jpg" />
+    <None Remove="Resources\Landmarks\germany_landmark.jpg" />
+    <None Remove="Resources\Landmarks\greece_landmark.jpg" />
+    <None Remove="Resources\Landmarks\greece_landmark.png" />
+    <None Remove="Resources\Landmarks\india_landmark.jpg" />
+    <None Remove="Resources\Landmarks\indonesia_landmark.jpg" />
+    <None Remove="Resources\Landmarks\iran_landmark.jpg" />
+    <None Remove="Resources\Landmarks\israel_landmark.jpg" />
+    <None Remove="Resources\Landmarks\italy_landmark.jpg" />
+    <None Remove="Resources\Landmarks\jamaica_landmark.jpg" />
+    <None Remove="Resources\Landmarks\japan_landmark.jpg" />
+    <None Remove="Resources\Landmarks\kazakhstan_landmark.jpg" />
+    <None Remove="Resources\Landmarks\kenya_landmark.jpg" />
+    <None Remove="Resources\Landmarks\libya_landmark.jpg" />
+    <None Remove="Resources\Landmarks\madagascar_landmark.jpg" />
+    <None Remove="Resources\Landmarks\mexico_landmark.jpg" />
+    <None Remove="Resources\Landmarks\morocco_landmark.jpg" />
+    <None Remove="Resources\Landmarks\netherlands_landmark.jpg" />
+    <None Remove="Resources\Landmarks\nigeria_landmark.jpg" />
+    <None Remove="Resources\Landmarks\north_korea_landmark.jpg" />
+    <None Remove="Resources\Landmarks\panama_landmark.jpg" />
+    <None Remove="Resources\Landmarks\peru_landmark.jpg" />
+    <None Remove="Resources\Landmarks\poland_landmark.jpg" />
+    <None Remove="Resources\Landmarks\portugal_landmark.jpg" />
+    <None Remove="Resources\Landmarks\russia_landmark.jpg" />
+    <None Remove="Resources\Landmarks\saudi_arabia_landmark.jpg" />
+    <None Remove="Resources\Landmarks\senegal_landmark.jpg" />
+    <None Remove="Resources\Landmarks\south_africa_landmark.jpg" />
+    <None Remove="Resources\Landmarks\south_korea_landmark.jpg" />
+    <None Remove="Resources\Landmarks\spain_landmark.jpg" />
+    <None Remove="Resources\Landmarks\sweden_landmark.jpg" />
+    <None Remove="Resources\Landmarks\switzerland_landmark.jpg" />
+    <None Remove="Resources\Landmarks\tanzania_landmark.jpg" />
+    <None Remove="Resources\Landmarks\thailand_landmark.jpg" />
+    <None Remove="Resources\Landmarks\tunisia_landmark.jpg" />
+    <None Remove="Resources\Landmarks\turkey_landmark.jpg" />
+    <None Remove="Resources\Landmarks\uae_landmark.jpg" />
+    <None Remove="Resources\Landmarks\uk_landmark.jpg" />
+    <None Remove="Resources\Landmarks\uruguay_landmark.jpg" />
+    <None Remove="Resources\Landmarks\usa_landmark.jpg" />
+    <None Remove="Resources\Landmarks\venezuela_landmark.jpg" />
+    <None Remove="Resources\Landmarks\vietnam_landmark.jpg" />
+    <None Remove="Resources\Landmarks\zimbabwe_landmark.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Resources\Contours\algeria_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\angola_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\argentina_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\austria_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\belarus_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\bolivia_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\brazil_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\cameroon_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\canada_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\chile_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\china_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\colombia_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\cuba_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\czechia_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\ecuador_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\egypt_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\ethiopia_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\france_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\georgia_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\germany_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\greece_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\india_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\indonesia_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\iran_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\israel_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\italy_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\jamaica_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\japan_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\kazakhstan_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\kenya_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\libya_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\madagascar_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\mexico_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\morocco_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\netherlands_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\nigeria_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\north_korea_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\panama_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\peru_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\poland_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\portugal_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\russia_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\saudi_arabia_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\senegal_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\south_africa_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\south_korea_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\spain_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\sweden_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\switzerland_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\tanzania_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\thailand_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\tunisia_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\turkey_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\uae_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\uk_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\uruguay_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\usa_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\venezuela_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\vietnam_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Contours\zimbabwe_contour.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Data\Countries.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Data\Records.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\algeria_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\angola_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\argentina_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\austria_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\belarus_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\bolivia_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\brazil_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\cameroon_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\canada_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\chile_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\china_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\colombia_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\cuba_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\czechia_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\ecuador_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\egypt_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\ethiopia_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\france_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\georgia_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\germany_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\greece_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\india_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\indonesia_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\iran_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\israel_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\italy_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\jamaica_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\japan_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\kazakhstan_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\kenya_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\libya_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\madagascar_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\mexico_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\morocco_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\netherlands_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\nigeria_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\north_korea_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\panama_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\peru_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\poland_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\portugal_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\russia_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\saudi_arabia_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\senegal_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\south_africa_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\south_korea_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\spain_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\sweden_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\switzerland_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\tanzania_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\thailand_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\tunisia_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\turkey_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\uae_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\uk_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\uruguay_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\usa_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\venezuela_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\vietnam_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Flags\zimbabwe_flag.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\algeria_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\angola_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\argentina_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\austria_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\belarus_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\bolivia_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\brazil_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\cameroon_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\canada_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\chile_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\china_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\colombia_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\cuba_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\czechia_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\ecuador_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\egypt_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\ethiopia_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\france_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\georgia_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\germany_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\greece_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\greece_landmark.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\india_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\indonesia_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\iran_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\israel_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\italy_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\jamaica_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\japan_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\kazakhstan_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\kenya_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\libya_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\madagascar_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\mexico_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\morocco_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\netherlands_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\nigeria_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\north_korea_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\panama_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\peru_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\poland_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\portugal_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\russia_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\saudi_arabia_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\senegal_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\south_africa_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\south_korea_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\spain_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\sweden_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\switzerland_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\tanzania_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\thailand_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\tunisia_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\turkey_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\uae_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\uk_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\uruguay_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\usa_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\venezuela_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\vietnam_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Resources\Landmarks\zimbabwe_landmark.jpg">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

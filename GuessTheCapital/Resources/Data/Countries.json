@@ -1,0 +1,482 @@
+[
+  {
+    "CountryName": "Франция",
+    "CapitalName": "Париж",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/france_flag.png",
+    "ContourPath": "Resources/Contours/france_contour.png",
+    "LandmarkPath": "Resources/Landmarks/france_landmark.jpg"
+  },
+  {
+    "CountryName": "Великобритания",
+    "CapitalName": "Лондон",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/uk_flag.png",
+    "ContourPath": "Resources/Contours/uk_contour.png",
+    "LandmarkPath": "Resources/Landmarks/uk_landmark.jpg"
+  },
+  {
+    "CountryName": "Германия",
+    "CapitalName": "Берлин",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/germany_flag.png",
+    "ContourPath": "Resources/Contours/germany_contour.png",
+    "LandmarkPath": "Resources/Landmarks/germany_landmark.jpg"
+  },
+  {
+    "CountryName": "Италия",
+    "CapitalName": "Рим",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/italy_flag.png",
+    "ContourPath": "Resources/Contours/italy_contour.png",
+    "LandmarkPath": "Resources/Landmarks/italy_landmark.jpg"
+  },
+  {
+    "CountryName": "Испания",
+    "CapitalName": "Мадрид",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/spain_flag.png",
+    "ContourPath": "Resources/Contours/spain_contour.png",
+    "LandmarkPath": "Resources/Landmarks/spain_landmark.jpg"
+  },
+  {
+    "CountryName": "Россия",
+    "CapitalName": "Москва",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/russia_flag.png",
+    "ContourPath": "Resources/Contours/russia_contour.png",
+    "LandmarkPath": "Resources/Landmarks/russia_landmark.jpg"
+  },
+  {
+    "CountryName": "Греция",
+    "CapitalName": "Афины",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/greece_flag.png",
+    "ContourPath": "Resources/Contours/greece_contour.png",
+    "LandmarkPath": "Resources/Landmarks/greece_landmark.jpg"
+  },
+  {
+    "CountryName": "Польша",
+    "CapitalName": "Варшава",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/poland_flag.png",
+    "ContourPath": "Resources/Contours/poland_contour.png",
+    "LandmarkPath": "Resources/Landmarks/poland_landmark.jpg"
+  },
+  {
+    "CountryName": "Австрия",
+    "CapitalName": "Вена",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/austria_flag.png",
+    "ContourPath": "Resources/Contours/austria_contour.png",
+    "LandmarkPath": "Resources/Landmarks/austria_landmark.jpg"
+  },
+  {
+    "CountryName": "Португалия",
+    "CapitalName": "Лиссабон",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/portugal_flag.png",
+    "ContourPath": "Resources/Contours/portugal_contour.png",
+    "LandmarkPath": "Resources/Landmarks/portugal_landmark.jpg"
+  },
+  {
+    "CountryName": "Швейцария",
+    "CapitalName": "Берн",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/switzerland_flag.png",
+    "ContourPath": "Resources/Contours/switzerland_contour.png",
+    "LandmarkPath": "Resources/Landmarks/switzerland_landmark.jpg"
+  },
+  {
+    "CountryName": "Нидерланды",
+    "CapitalName": "Амстердам",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/netherlands_flag.png",
+    "ContourPath": "Resources/Contours/netherlands_contour.png",
+    "LandmarkPath": "Resources/Landmarks/netherlands_landmark.jpg"
+  },
+  {
+    "CountryName": "Чехия",
+    "CapitalName": "Прага",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/czechia_flag.png",
+    "ContourPath": "Resources/Contours/czechia_contour.png",
+    "LandmarkPath": "Resources/Landmarks/czechia_landmark.jpg"
+  },
+  {
+    "CountryName": "Швеция",
+    "CapitalName": "Стокгольм",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/sweden_flag.png",
+    "ContourPath": "Resources/Contours/sweden_contour.png",
+    "LandmarkPath": "Resources/Landmarks/sweden_landmark.jpg"
+  },
+  {
+    "CountryName": "Беларусь",
+    "CapitalName": "Минск",
+    "Region": "Europe",
+    "FlagPath": "Resources/Flags/belarus_flag.png",
+    "ContourPath": "Resources/Contours/belarus_contour.png",
+    "LandmarkPath": "Resources/Landmarks/belarus_landmark.jpg"
+  },
+  {
+    "CountryName": "Китай",
+    "CapitalName": "Пекин",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/china_flag.png",
+    "ContourPath": "Resources/Contours/china_contour.png",
+    "LandmarkPath": "Resources/Landmarks/china_landmark.jpg"
+  },
+  {
+    "CountryName": "Япония",
+    "CapitalName": "Токио",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/japan_flag.png",
+    "ContourPath": "Resources/Contours/japan_contour.png",
+    "LandmarkPath": "Resources/Landmarks/japan_landmark.jpg"
+  },
+  {
+    "CountryName": "Индия",
+    "CapitalName": "Нью-Дели",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/india_flag.png",
+    "ContourPath": "Resources/Contours/india_contour.png",
+    "LandmarkPath": "Resources/Landmarks/india_landmark.jpg"
+  },
+  {
+    "CountryName": "Южная Корея",
+    "CapitalName": "Сеул",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/south_korea_flag.png",
+    "ContourPath": "Resources/Contours/south_korea_contour.png",
+    "LandmarkPath": "Resources/Landmarks/south_korea_landmark.jpg"
+  },
+  {
+    "CountryName": "Таиланд",
+    "CapitalName": "Бангкок",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/thailand_flag.png",
+    "ContourPath": "Resources/Contours/thailand_contour.png",
+    "LandmarkPath": "Resources/Landmarks/thailand_landmark.jpg"
+  },
+  {
+    "CountryName": "Турция",
+    "CapitalName": "Анкара",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/turkey_flag.png",
+    "ContourPath": "Resources/Contours/turkey_contour.png",
+    "LandmarkPath": "Resources/Landmarks/turkey_landmark.jpg"
+  },
+  {
+    "CountryName": "Вьетнам",
+    "CapitalName": "Ханой",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/vietnam_flag.png",
+    "ContourPath": "Resources/Contours/vietnam_contour.png",
+    "LandmarkPath": "Resources/Landmarks/vietnam_landmark.jpg"
+  },
+  {
+    "CountryName": "Израиль",
+    "CapitalName": "Иерусалим",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/israel_flag.png",
+    "ContourPath": "Resources/Contours/israel_contour.png",
+    "LandmarkPath": "Resources/Landmarks/israel_landmark.jpg"
+  },
+  {
+    "CountryName": "ОАЭ",
+    "CapitalName": "Абу-Даби",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/uae_flag.png",
+    "ContourPath": "Resources/Contours/uae_contour.png",
+    "LandmarkPath": "Resources/Landmarks/uae_landmark.jpg"
+  },
+  {
+    "CountryName": "Казахстан",
+    "CapitalName": "Астана",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/kazakhstan_flag.png",
+    "ContourPath": "Resources/Contours/kazakhstan_contour.png",
+    "LandmarkPath": "Resources/Landmarks/kazakhstan_landmark.jpg"
+  },
+  {
+    "CountryName": "Индонезия",
+    "CapitalName": "Джакарта",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/indonesia_flag.png",
+    "ContourPath": "Resources/Contours/indonesia_contour.png",
+    "LandmarkPath": "Resources/Landmarks/indonesia_landmark.jpg"
+  },
+  {
+    "CountryName": "Саудовская Аравия",
+    "CapitalName": "Эр-Рияд",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/saudi_arabia_flag.png",
+    "ContourPath": "Resources/Contours/saudi_arabia_contour.png",
+    "LandmarkPath": "Resources/Landmarks/saudi_arabia_landmark.jpg"
+  },
+  {
+    "CountryName": "Иран",
+    "CapitalName": "Тегеран",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/iran_flag.png",
+    "ContourPath": "Resources/Contours/iran_contour.png",
+    "LandmarkPath": "Resources/Landmarks/iran_landmark.jpg"
+  },
+  {
+    "CountryName": "КНДР",
+    "CapitalName": "Пхеньян",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/north_korea_flag.png",
+    "ContourPath": "Resources/Contours/north_korea_contour.png",
+    "LandmarkPath": "Resources/Landmarks/north_korea_landmark.jpg"
+  },
+  {
+    "CountryName": "Грузия",
+    "CapitalName": "Тбилиси",
+    "Region": "Asia",
+    "FlagPath": "Resources/Flags/georgia_flag.png",
+    "ContourPath": "Resources/Contours/georgia_contour.png",
+    "LandmarkPath": "Resources/Landmarks/georgia_landmark.jpg"
+  },
+  {
+    "CountryName": "Египет",
+    "CapitalName": "Каир",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/egypt_flag.png",
+    "ContourPath": "Resources/Contours/egypt_contour.png",
+    "LandmarkPath": "Resources/Landmarks/egypt_landmark.jpg"
+  },
+  {
+    "CountryName": "Марокко",
+    "CapitalName": "Рабат",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/morocco_flag.png",
+    "ContourPath": "Resources/Contours/morocco_contour.png",
+    "LandmarkPath": "Resources/Landmarks/morocco_landmark.jpg"
+  },
+  {
+    "CountryName": "ЮАР",
+    "CapitalName": "Претория",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/south_africa_flag.png",
+    "ContourPath": "Resources/Contours/south_africa_contour.png",
+    "LandmarkPath": "Resources/Landmarks/south_africa_landmark.jpg"
+  },
+  {
+    "CountryName": "Мадагаскар",
+    "CapitalName": "Антананариву",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/madagascar_flag.png",
+    "ContourPath": "Resources/Contours/madagascar_contour.png",
+    "LandmarkPath": "Resources/Landmarks/madagascar_landmark.jpg"
+  },
+  {
+    "CountryName": "Тунис",
+    "CapitalName": "Тунис",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/tunisia_flag.png",
+    "ContourPath": "Resources/Contours/tunisia_contour.png",
+    "LandmarkPath": "Resources/Landmarks/tunisia_landmark.jpg"
+  },
+  {
+    "CountryName": "Алжир",
+    "CapitalName": "Алжир",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/algeria_flag.png",
+    "ContourPath": "Resources/Contours/algeria_contour.png",
+    "LandmarkPath": "Resources/Landmarks/algeria_landmark.jpg"
+  },
+  {
+    "CountryName": "Эфиопия",
+    "CapitalName": "Аддис-Абеба",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/ethiopia_flag.png",
+    "ContourPath": "Resources/Contours/ethiopia_contour.png",
+    "LandmarkPath": "Resources/Landmarks/ethiopia_landmark.jpg"
+  },
+  {
+    "CountryName": "Кения",
+    "CapitalName": "Найроби",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/kenya_flag.png",
+    "ContourPath": "Resources/Contours/kenya_contour.png",
+    "LandmarkPath": "Resources/Landmarks/kenya_landmark.jpg"
+  },
+  {
+    "CountryName": "Нигерия",
+    "CapitalName": "Абуджа",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/nigeria_flag.png",
+    "ContourPath": "Resources/Contours/nigeria_contour.png",
+    "LandmarkPath": "Resources/Landmarks/nigeria_landmark.jpg"
+  },
+  {
+    "CountryName": "Сенегал",
+    "CapitalName": "Дакар",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/senegal_flag.png",
+    "ContourPath": "Resources/Contours/senegal_contour.png",
+    "LandmarkPath": "Resources/Landmarks/senegal_landmark.jpg"
+  },
+  {
+    "CountryName": "Танзания",
+    "CapitalName": "Додома",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/tanzania_flag.png",
+    "ContourPath": "Resources/Contours/tanzania_contour.png",
+    "LandmarkPath": "Resources/Landmarks/tanzania_landmark.jpg"
+  },
+  {
+    "CountryName": "Ангола",
+    "CapitalName": "Луанда",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/angola_flag.png",
+    "ContourPath": "Resources/Contours/angola_contour.png",
+    "LandmarkPath": "Resources/Landmarks/angola_landmark.jpg"
+  },
+  {
+    "CountryName": "Камерун",
+    "CapitalName": "Яунде",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/cameroon_flag.png",
+    "ContourPath": "Resources/Contours/cameroon_contour.png",
+    "LandmarkPath": "Resources/Landmarks/cameroon_landmark.jpg"
+  },
+  {
+    "CountryName": "Зимбабве",
+    "CapitalName": "Хараре",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/zimbabwe_flag.png",
+    "ContourPath": "Resources/Contours/zimbabwe_contour.png",
+    "LandmarkPath": "Resources/Landmarks/zimbabwe_landmark.jpg"
+  },
+  {
+    "CountryName": "Ливия",
+    "CapitalName": "Триполи",
+    "Region": "Africa",
+    "FlagPath": "Resources/Flags/libya_flag.png",
+    "ContourPath": "Resources/Contours/libya_contour.png",
+    "LandmarkPath": "Resources/Landmarks/libya_landmark.jpg"
+  },
+  {
+    "CountryName": "США",
+    "CapitalName": "Вашингтон",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/usa_flag.png",
+    "ContourPath": "Resources/Contours/usa_contour.png",
+    "LandmarkPath": "Resources/Landmarks/usa_landmark.jpg"
+  },
+  {
+    "CountryName": "Канада",
+    "CapitalName": "Оттава",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/canada_flag.png",
+    "ContourPath": "Resources/Contours/canada_contour.png",
+    "LandmarkPath": "Resources/Landmarks/canada_landmark.jpg"
+  },
+  {
+    "CountryName": "Мексика",
+    "CapitalName": "Мехико",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/mexico_flag.png",
+    "ContourPath": "Resources/Contours/mexico_contour.png",
+    "LandmarkPath": "Resources/Landmarks/mexico_landmark.jpg"
+  },
+  {
+    "CountryName": "Бразилия",
+    "CapitalName": "Бразилиа",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/brazil_flag.png",
+    "ContourPath": "Resources/Contours/brazil_contour.png",
+    "LandmarkPath": "Resources/Landmarks/brazil_landmark.jpg"
+  },
+  {
+    "CountryName": "Аргентина",
+    "CapitalName": "Буэнос-Айрес",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/argentina_flag.png",
+    "ContourPath": "Resources/Contours/argentina_contour.png",
+    "LandmarkPath": "Resources/Landmarks/argentina_landmark.jpg"
+  },
+  {
+    "CountryName": "Куба",
+    "CapitalName": "Гавана",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/cuba_flag.png",
+    "ContourPath": "Resources/Contours/cuba_contour.png",
+    "LandmarkPath": "Resources/Landmarks/cuba_landmark.jpg"
+  },
+  {
+    "CountryName": "Чили",
+    "CapitalName": "Сантьяго",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/chile_flag.png",
+    "ContourPath": "Resources/Contours/chile_contour.png",
+    "LandmarkPath": "Resources/Landmarks/chile_landmark.jpg"
+  },
+  {
+    "CountryName": "Колумбия",
+    "CapitalName": "Богота",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/colombia_flag.png",
+    "ContourPath": "Resources/Contours/colombia_contour.png",
+    "LandmarkPath": "Resources/Landmarks/colombia_landmark.jpg"
+  },
+  {
+    "CountryName": "Перу",
+    "CapitalName": "Лима",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/peru_flag.png",
+    "ContourPath": "Resources/Contours/peru_contour.png",
+    "LandmarkPath": "Resources/Landmarks/peru_landmark.jpg"
+  },
+  {
+    "CountryName": "Уругвай",
+    "CapitalName": "Монтевидео",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/uruguay_flag.png",
+    "ContourPath": "Resources/Contours/uruguay_contour.png",
+    "LandmarkPath": "Resources/Landmarks/uruguay_landmark.jpg"
+  },
+  {
+    "CountryName": "Венесуэла",
+    "CapitalName": "Каракас",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/venezuela_flag.png",
+    "ContourPath": "Resources/Contours/venezuela_contour.png",
+    "LandmarkPath": "Resources/Landmarks/venezuela_landmark.jpg"
+  },
+  {
+    "CountryName": "Панама",
+    "CapitalName": "Панама",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/panama_flag.png",
+    "ContourPath": "Resources/Contours/panama_contour.png",
+    "LandmarkPath": "Resources/Landmarks/panama_landmark.jpg"
+  },
+  {
+    "CountryName": "Эквадор",
+    "CapitalName": "Кито",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/ecuador_flag.png",
+    "ContourPath": "Resources/Contours/ecuador_contour.png",
+    "LandmarkPath": "Resources/Landmarks/ecuador_landmark.jpg"
+  },
+  {
+    "CountryName": "Боливия",
+    "CapitalName": "Сукре",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/bolivia_flag.png",
+    "ContourPath": "Resources/Contours/bolivia_contour.png",
+    "LandmarkPath": "Resources/Landmarks/bolivia_landmark.jpg"
+  },
+  {
+    "CountryName": "Ямайка",
+    "CapitalName": "Кингстон",
+    "Region": "America",
+    "FlagPath": "Resources/Flags/jamaica_flag.png",
+    "ContourPath": "Resources/Contours/jamaica_contour.png",
+    "LandmarkPath": "Resources/Landmarks/jamaica_landmark.jpg"
+  }
+]
